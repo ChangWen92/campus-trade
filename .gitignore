@@ -1,0 +1,14 @@
+# 后端
+campus-trade/target/
+campus-trade/.idea/
+campus-trade/*.iml
+campus-trade/src/main/resources/application-local.yml
+
+# 前端
+vue-admin-template/node_modules/
+vue-admin-template/dist/
+vue-admin-template/.idea/
+
+# 通用
+*.log
+.DS_Store
